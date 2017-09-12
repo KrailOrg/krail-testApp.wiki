@@ -2,7 +2,37 @@
 # Change Log for krail-testapp
 
 
-# [0.10.5.0](https://github.com/davidsowerby/krail-testapp/tree/develop) (2017-09-11)
+# [0.10.6.0](https://github.com/davidsowerby/krail-testapp/tree/develop) (2017-09-12)
+
+## Summary
+
+- File missed from previous commit
+- Updated to krail-bench 0.11.0.0, to use run headless
+- Added "clear database" button to Payroll view, to enable clean start for repeatable test
+
+
+## Issues closed
+   None
+
+## Detail
+
+File missed from previous commit
+
+
+---
+
+Updated to krail-bench 0.11.0.0, to use run headless
+
+
+---
+
+Added "clear database" button to Payroll view, to enable clean start for repeatable test
+
+
+---
+---
+
+# [0.10.5.0](https://github.com/davidsowerby/krail-testapp/tree/0.10.5.0) (2017-09-11)
 
 ## Summary
 
@@ -986,74 +1016,6 @@ Changes to support [18](https://github.com/davidsowerby/krail-master/issues/18)
 Modify test timing for container
 
 The push test in a container needed to be slowed down
-
-
----
----
-
-# [0.7.5](https://github.com/davidsowerby/krail-testapp/tree/0.7.5) (2015-03-14)
-
-## Summary
-
-- Released, see tag for version
-- Release notes and version.properties generated
-- Updated version information
-- See [346](https://github.com/davidsowerby/krail/issues/346) ViewChangeListeners replaced by Event Bus
-- Widgetset deleted and aded to .gitignore
-- See [349](https://github.com/davidsowerby/krail/issues/349) Event bus does not need to be injected into subscribers, only publishers.
-- See [345](https://github.com/davidsowerby/krail/issues/345) Locale change listeners replaced by event bus
-- [342](https://github.com/davidsowerby/krail/issues/342) Scopes corrected
-- See [304](https://github.com/davidsowerby/krail/issues/304) Change to logback
-
-
-## Issues closed
-   None
-
-## Detail
-
-Released, see tag for version
-
----
-
-Release notes and version.properties generated
-
----
-
-Updated version information
-
-
----
-
-See [346](https://github.com/davidsowerby/krail/issues/346) ViewChangeListeners replaced by Event Bus
-
-
----
-
-Widgetset deleted and aded to .gitignore
-
-
----
-
-See [349](https://github.com/davidsowerby/krail/issues/349) Event bus does not need to be injected into subscribers, only publishers.
-
-
----
-
-See [345](https://github.com/davidsowerby/krail/issues/345) Locale change listeners replaced by event bus
-
-
----
-
-[342](https://github.com/davidsowerby/krail/issues/342) Scopes corrected
-
-Some new tests, but also the need to explicilty add standard pages has been removed.
-
-
----
-
-See [304](https://github.com/davidsowerby/krail/issues/304) Change to logback
-
-Logging configuration files changed
 
 
 ---
